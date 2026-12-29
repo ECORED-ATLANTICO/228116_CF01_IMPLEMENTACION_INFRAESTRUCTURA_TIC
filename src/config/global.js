@@ -1,17 +1,14 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Implementación de TI y centro de datos',
+    Description:
+      'A través de este componente formativo se conocerá la importancia de un centro de datos en una empresa y la gestión administrativa necesaria para su funcionamiento. Además de la planificación de actividades para el adecuado mantenimiento de la infraestructura de las tecnologías de la información.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
       {
         clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
-      },
-      {
-        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
+        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.png',
       },
     ],
   },
@@ -31,13 +28,23 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Esquema organizativo',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Infraestructura tecnológica',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Red de datos',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Modelos de referencia',
+            hash: 't_1_3',
           },
         ],
       },
@@ -45,25 +52,74 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Centro de datos',
         desarrolloContenidos: true,
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Mantenimiento',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '3.1',
+            titulo: 'Tipos',
+            hash: 't_3_1',
+          },
+          {
+            numero: '3.2',
+            titulo: 'Protocolo de mantenimiento',
+            hash: 't_3_2',
+          },
+          {
+            numero: '3.3',
+            titulo: 'Normas y estándares de los data center',
+            hash: 't_3_3',
+          },
+          {
+            numero: '3.4',
+            titulo: 'Normas y estándares nacionales e internacionales',
+            hash: 't_3_4',
+          },
+        ],
       },
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Tema 4',
+        titulo: 'Redes convergentes',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Modelo de red de convergencia',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Características de la arquitectura',
+            hash: 't_4_2',
+          },
+          {
+            numero: '4.3',
+            titulo: 'Retos técnicos sobre redes convergentes',
+            hash: 't_4_3',
+          },
+          {
+            numero: '4.4',
+            titulo: 'Sistema de telefonía',
+            hash: 't_4_4',
+          },
+          {
+            numero: '4.5',
+            titulo: 'Características',
+            hash: 't_4_5',
+          },
+        ],
       },
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: 'Tema 5',
+        titulo: 'Informática forense',
         desarrolloContenidos: true,
       },
     ],
