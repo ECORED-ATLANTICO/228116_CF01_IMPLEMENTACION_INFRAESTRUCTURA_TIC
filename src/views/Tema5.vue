@@ -13,9 +13,9 @@
         div.banner-text.shadow
           p.mb-0 La tecnología ha crecido a pasos gigantescos desde su aparición; en la actualidad el procesamiento de datos e información se realiza de manera ágil, sin embargo, los mismos pueden ser vulnerados a través de estrategias que infringen la privacidad y seguridad en los sistemas de información. Los ataques a los sistemas son cada vez más frecuentes, daños en bases de datos, sustracción de información personal, vulnerabilidades en los sistemas que permiten que personas inescrupulosas accedan a contenido confidencial sin autorización. La informática forense es una estrategia analítica que permite identificar, proteger, mitigar y salvaguardar la información, también permite realizar seguimiento, auditoría y control sobre desde qué dispositivo se realizó el ataque al sistema “escena del delito”, además de identificar la huella digital que quedó una vez se cometió el acceso no autorizado. 
 
-    p.mb-5 A continuación, se citan algunos ejemplos de noticias acerca de “ataques” a los sistemas masivos de información: 
+    p.mb-4 A continuación, se citan algunos ejemplos de noticias acerca de “ataques” a los sistemas masivos de información: 
 
-    .row.justify-content-center.align-items-center.mb-4.mb-lg-5.z-2
+    .row.justify-content-center.align-items-center.mb-4.z-2
       .col-lg-9
         AcordionA(tipo="b" clase-tarjeta="tarjeta bg-secundario-s5")
           div(titulo="Ciberataque a Facebook: millones de cuentas expuestas")
@@ -64,7 +64,7 @@
       .col-lg-11
         p.mb-0 Ahora, la definición de informática forense es un proceso para la recopilación, análisis y presentación de información que sirva como evidencia. Entendido de otra manera, es la unión del derecho y la informática para presentar ante un tribunal de justicia las evidencias necesarias y que estas sean admisibles, esto encaminado a revelar algún ataque cibernético. 
 
-    .row.justify-content-center.z-2.mb-5
+    .row.justify-content-center.z-2.mb-4
       .col-xl-10
         .tarjeta.bg-grad-primario.p-4.py-3.mb-5
           .row.justify-content-around.align-items-center
