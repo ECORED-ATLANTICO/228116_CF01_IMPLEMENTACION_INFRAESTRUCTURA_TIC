@@ -75,6 +75,8 @@ figcaption, table caption
   background-color: $color-secundario
 .bg-grad-primario
   background: linear-gradient(90deg, rgba(243, 244, 250, 0.98) 0%, rgba(225, 227, 242, 1) 100%)
+.bg-contenido
+  background-color: $color-acento-contenido
 
 .fullwidth-bg
   display: none
@@ -108,3 +110,25 @@ figcaption, table caption
   position: absolute
   top: -80px
   left: 0
+  &--video
+    top: -50px
+
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+      background-color: $color-acento-contenido
+      h4
+        color: $color-sistema-texto
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.5rem
+    bottom: 0    
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    transform: translateY(calc( 100% - 3.28rem ))
+    background-color: $color-acento-contenido
+    font-size: 1em
