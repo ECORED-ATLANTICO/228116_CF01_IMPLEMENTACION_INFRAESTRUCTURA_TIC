@@ -170,23 +170,6 @@
                     span Recurso
                     i.fas.fa-file-download
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 </template>
 
 <script>

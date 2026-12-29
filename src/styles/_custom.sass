@@ -73,6 +73,8 @@ figcaption, table caption
 
 .bg-secundario
   background-color: $color-secundario
+.bg-secundario-s5
+  background-color: $color-secundario-s5
 .bg-grad-primario
   background: linear-gradient(90deg, rgba(243, 244, 250, 0.98) 0%, rgba(225, 227, 242, 1) 100%)
 .bg-contenido
@@ -105,6 +107,9 @@ figcaption, table caption
 .imgw-135
   width: 135px
   margin: 0 auto
+.imgw-56
+  width: 56px
+  margin: 0 auto
 
 .position-custom
   position: absolute
@@ -132,3 +137,36 @@ figcaption, table caption
     transform: translateY(calc( 100% - 3.28rem ))
     background-color: $color-acento-contenido
     font-size: 1em
+
+.acordion
+  .acordion__activo
+    background-color: $color-secundario-s10
+
+  .acordion__accion__btn--b
+    background-color: $color-acento-botones
+    border-color: $color-acento-botones
+
+.accesibilidad
+  z-index: 3
+
+
+.bg-audio
+  background: url('../assets/curso/common/bg-audio.png')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.tarjeta-audio
+  background-color: $white
+  &__texto
+    color: $color-sistema-texto !important
+    font-style: normal !important
+
+  .tarjeta-audio__input input[type=range]
+    background-color: $color-acento-contenido !important
+
+  .audio__btn
+    background-color: $color-acento-botones !important
+
+  &__tiempo
+    color: $color-sistema-texto !important
