@@ -86,6 +86,8 @@ figcaption, table caption
   background-color: $color-acento-contenido
 .bg-botones
   background-color: $color-acento-botones
+.bg-terciario
+  background-color: $color-terciario
 
 .fullwidth-bg
   display: none
@@ -113,6 +115,9 @@ figcaption, table caption
   margin: 0 auto
 .imgw-135
   width: 135px
+  margin: 0 auto
+.imgw-125
+  width: 125px
   margin: 0 auto
 .imgw-56
   width: 56px
@@ -183,3 +188,62 @@ figcaption, table caption
       width: 40% !important
     .col-lg-8.col-xl-9
       width: 60% !important
+
+.tabs-a__tab.tabs-a__tab__selected
+  background-color: $color-acento-botones
+
+.linea-tiempo-d
+  &__item__content
+    background-color: $color-acento-contenido-a5
+    padding: .5rem
+  &__item--selected
+    .linea-tiempo-d__item__content
+      background-color: $color-acento-contenido-a10
+    .linea-tiempo-d__item__number
+      color: $color-sistema-texto !important
+  &__item__number
+    background-color: $color-acento-contenido-a5
+
+.titulo-con-imagen
+  display: flex
+  align-items: center
+  position: relative
+.titulo-con-imagen__fondo
+  background: linear-gradient(90deg, rgba(225, 227, 242, 0.98) 0%, rgba(196, 243, 251, 1) 100%);
+  border-radius: 20px
+  padding: 10px 20px
+  display: inline-flex
+  align-items: center
+.titulo-con-imagen__imagen
+  position: absolute
+  left: -10px
+  width: 45px
+.titulo-con-imagen__texto
+  margin: 0
+  padding-left: 55px
+
+.slyder-f
+  align-items: center
+  border-radius: 20px
+
+  &__slyde
+    padding: 10px !important
+
+  .slyder-f__main
+    width: 70%
+
+    @media (min-width: 769px)
+      width: 80%
+
+.slyder-f__btn
+  height: 46px
+  width: 46px
+  max-width: 46px
+  background-color: $color-acento-botones
+  border-radius: 50%
+  padding: 0 !important
+  margin: 0 auto
+  .fa-chevron-left
+    font-size: 18px
+  .fa-chevron-right
+    font-size: 18px
